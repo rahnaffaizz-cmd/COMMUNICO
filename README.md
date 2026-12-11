@@ -62,7 +62,23 @@ jalan, atau nama obat, ketika juru bahasa isyarat tidak tersedia.
 
 ---
 
-## Memasang di komputer baru
+## Membagikan sebagai software
+
+Untuk laptop yang hanya memakai programnya, tidak perlu Python maupun Git:
+
+```powershell
+.\.venv\Scripts\python.exe kemasuat_software.py
+```
+
+Hasilnya `dist\COMUNICO-Windows.zip` (sekitar 370 MB). Penerima mengekstraknya,
+lalu klik dua kali `Pasang COMUNICO.bat`. Ikon COMUNICO muncul di Desktop dan
+Start Menu. Isinya jendela percakapan dua sisi beserta model isyarat dan model
+suara. Riwayat percakapan (`log/`) dan rekaman tangan (`data/`) tidak ikut.
+Setelah kode atau model berubah, jalankan lagi perintah di atas.
+
+---
+
+## Memasang di komputer baru (untuk mengembangkan)
 
 Butuh **Python 3.11 atau 3.12**. MediaPipe belum menyediakan versi untuk
 Python 3.13 ke atas, jadi versi yang lebih baru tidak akan bisa dipakai.
