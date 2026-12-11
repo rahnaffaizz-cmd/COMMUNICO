@@ -1,0 +1,36 @@
+COMUNICO - percakapan dua arah BISINDO
+======================================
+
+MEMASANG
+1. Klik kanan file ZIP, pilih "Extract All" (Ekstrak Semua).
+2. Buka folder hasilnya, klik dua kali "Pasang COMUNICO.bat".
+3. Buka COMUNICO lewat ikon di Desktop.
+
+Kalau muncul "Windows protected your PC", klik "More info", lalu "Run anyway".
+Peringatan itu muncul karena file ini diunduh dan tidak bertanda tangan digital.
+
+Tidak mau memasang? Klik dua kali "Jalankan COMUNICO.bat".
+
+YANG DIBUTUHKAN
+- Windows 10 atau 11 (64-bit), RAM 4 GB, ruang kosong 1 GB.
+- Kamera. Mikrofon hanya untuk mode Suara.
+- Python tidak perlu dipasang, sudah ada di dalam.
+- Internet untuk menyuarakan teks isyarat. Kata yang pernah dibunyikan
+  tersimpan, jadi berikutnya bisa tanpa internet. Membaca isyarat dan mengubah
+  suara jadi teks tidak butuh internet.
+
+KALAU ADA MASALAH
+- Kamera tidak bisa dibuka: tutup Zoom, Teams, atau browser yang memakai kamera,
+  lalu periksa Pengaturan > Privasi & keamanan > Kamera.
+- Kamera yang terbuka salah: klik kanan ikon COMUNICO > Properties, lalu tambahkan
+  --kamera 1 di ujung kotak Target (didahului spasi).
+- Program tidak mau terbuka: kirim file app\log\program_terakhir.txt ke pembuatnya.
+
+PRIVASI
+Riwayat percakapan disimpan di laptop ini saja, di folder:
+%LOCALAPPDATA%\Programs\COMUNICO\app\log
+Teks yang disuarakan dikirim ke Google untuk diubah jadi suara.
+
+MENGHAPUS PROGRAM
+Hapus folder %LOCALAPPDATA%\Programs\COMUNICO dan ikon di Desktop serta Start
+Menu. Riwayat percakapan ikut terhapus.
