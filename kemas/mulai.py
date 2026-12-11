@@ -71,6 +71,7 @@ def layar_pembuka() -> str | None:
 
     akar = tk.Tk()
     akar.withdraw()
+    akar.title("COMUNICO")
     akar.overrideredirect(True)
     akar.configure(bg=GARIS)
     isi = tk.Frame(akar, bg=LATAR, padx=56, pady=36)
@@ -231,7 +232,8 @@ def utama() -> int:
         except Exception:  # noqa: BLE001
             galat = traceback.format_exc()
 
-    print(galat)
+    if "Traceback" in galat:
+        print(galat)
     pesan_galat("COMUNICO", jelaskan(galat, berkas))
     return 1
 
