@@ -42,3 +42,6 @@ log/
 
 # Gambar bentuk huruf, dibuat ulang dengan lihat_huruf.py.
 bentuk/
+
+# Hasil kemasan software (ratusan MB), dibuat ulang dengan kemas/buat_software.py.
+dist/
