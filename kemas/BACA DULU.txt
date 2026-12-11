@@ -27,8 +27,8 @@ KALAU ADA MASALAH
 - Program tidak mau terbuka: kirim file app\log\program_terakhir.txt ke pembuatnya.
 
 PRIVASI
-Riwayat percakapan disimpan di laptop ini saja, di folder:
-%LOCALAPPDATA%\Programs\COMUNICO\app\log
+Riwayat percakapan disimpan di laptop ini saja, di folder app\log milik COMUNICO,
+biasanya %LOCALAPPDATA%\Programs\COMUNICO\app\log
 Teks yang disuarakan dikirim ke Google untuk diubah jadi suara.
 
 MENGHAPUS PROGRAM

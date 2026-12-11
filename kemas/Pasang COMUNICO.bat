@@ -7,6 +7,11 @@ set "TUJUAN=%LOCALAPPDATA%\Programs\COMUNICO"
 
 if not exist "%ASAL%python\pythonw.exe" goto belum_ekstrak
 
+rem MediaPipe tidak bisa membaca lokasi yang memuat huruf beraksen atau non-Latin,
+rem misalnya nama pengguna "Jose" dengan aksen. Untuk kasus itu dipasang di C:\COMUNICO.
+"%ASAL%python\python.exe" -c "import os,sys; sys.exit(0 if os.environ['TUJUAN'].isascii() else 3)"
+if errorlevel 3 set "TUJUAN=%SystemDrive%\COMUNICO"
+
 echo.
 echo   Memasang COMUNICO, sekitar satu menit. Jangan tutup jendela ini.
 echo.

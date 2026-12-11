@@ -196,6 +196,14 @@ def utama() -> int:
             traceback.print_exc()
             return 1
 
+    if not str(FOLDER).isascii():
+        # MediaPipe gagal membuka modelnya sendiri dari lokasi seperti ini.
+        pesan_galat("COMUNICO", "COMUNICO tidak bisa dijalankan dari folder ini karena "
+                                "lokasinya memuat huruf beraksen atau non-Latin:\n\n"
+                                f"{FOLDER.parent}\n\nPindahkan folder COMUNICO ke C:/COMUNICO, "
+                                'atau pasang lewat "Pasang COMUNICO.bat".')
+        return 1
+
     if sys.platform == "win32":
         try:
             import ctypes
