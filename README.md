@@ -67,7 +67,7 @@ jalan, atau nama obat, ketika juru bahasa isyarat tidak tersedia.
 Untuk laptop yang hanya memakai programnya, tidak perlu Python maupun Git:
 
 ```powershell
-.\.venv\Scripts\python.exe kemasuat_software.py
+.\.venv\Scripts\python.exe kemas\buat_software.py
 ```
 
 Hasilnya `dist\COMUNICO-Windows.zip` (sekitar 370 MB). Penerima mengekstraknya,
